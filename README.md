@@ -6,7 +6,7 @@ Die Lösung basiert auf **Java (NIO.2)** für effizientes I/O und **Docker** fü
 
 ---
 
-## 🚀 1. Wie wird das Programm gestartet?
+## 1. Wie wird das Programm gestartet?
 
 Das Programm ist als eigenständiges "Fat JAR" konzipiert. Es benötigt eine laufende RabbitMQ-Instanz.
 
@@ -40,7 +40,7 @@ java -jar target/file-scanner-1.0-SNAPSHOT.jar .
 
 -----
 
-## ⚙️ 2. Welche Konfiguration oder Parameter sind erforderlich?
+## 2. Welche Konfiguration oder Parameter sind erforderlich?
 
 Das Programm akzeptiert Argumente direkt über die Kommandozeile beim Start.
 
@@ -64,14 +64,14 @@ Das Programm akzeptiert Argumente direkt über die Kommandozeile beim Start.
 
 -----
 
-## ✅ 3. Wie können die gesendeten Nachrichten überprüft werden?
+## 3. Wie können die gesendeten Nachrichten überprüft werden?
 
 Die RabbitMQ-Instanz verfügt über ein Management-Interface.
 
 1.  Öffnen Sie im Browser: **http://localhost:15672**
 2.  Loggen Sie sich ein:
-    * **User:** `user`
-    * **Password:** `password`
+    * **User:** `chaaben`
+    * **Password:** `123456`
 3.  Navigieren Sie zum Reiter **"Queues"**.
 4.  Klicken Sie auf die Queue **`file_queue`**.
 5.  Klappen Sie den Bereich **"Get messages"** auf.
@@ -81,9 +81,9 @@ Sie sehen nun den JSON-Payload der verarbeiteten Dateien, z.B.:
 
 ```json
 {
-    "filename": "App.java",
-    "path": "C:\\Projekt\\src\\main\\java\\com\\norcom\\App.java",
-    "size_bytes": 1450,
-    "created": "2025-12-04T10:00:00Z"
+  "filename": "App.java",
+  "path": "C:\\Projekt\\src\\main\\java\\com\\norcom\\App.java",
+  "size_bytes": 1450,
+  "created": "2025-12-04T10:00:00Z"
 }
 ```
