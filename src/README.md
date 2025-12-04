@@ -70,8 +70,8 @@ Die RabbitMQ-Instanz verfügt über ein Management-Interface.
 
 1.  Öffnen Sie im Browser: **http://localhost:15672**
 2.  Loggen Sie sich ein:
-    * **User:** `user`
-    * **Password:** `password`
+    * **User:** `chaaben`
+    * **Password:** `123456`
 3.  Navigieren Sie zum Reiter **"Queues"**.
 4.  Klicken Sie auf die Queue **`file_queue`**.
 5.  Klappen Sie den Bereich **"Get messages"** auf.
